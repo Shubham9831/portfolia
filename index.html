@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shubham Yadav - Computer Science Engineering Student, Software Developer, and AI/ML Enthusiast. Check out my projects, skills, education, and achievements.">
+    <title>Shubham Yadav | CSE Student & Software Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-header">
+        <nav class="nav-container">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>SY<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-glow reveal-item">Available for Internships & Projects</div>
+                <h1 class="reveal-item">
+                    Hi, I'm <span class="text-gradient">Shubham Yadav</span>
+                </h1>
+                <p class="hero-subtitle reveal-item">
+                    Computer Science Engineering Student <span class="separator">|</span> Software Developer <span class="separator">|</span> AI & Data Science Enthusiast
+                </p>
+                <div class="hero-ctas reveal-item">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Contact Me</span>
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-graphic reveal-item">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="window-dot red"></div>
+                        <div class="window-dot yellow"></div>
+                        <div class="window-dot green"></div>
+                        <div class="window-title">shubham.js</div>
+                    </div>
+                    <div class="code-body">
+                        <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+    <span class="property">name</span>: <span class="string">'Shubham Yadav'</span>,
+    <span class="property">education</span>: <span class="string">'B.Tech CSE'</span>,
+    <span class="property">skills</span>: [
+        <span class="string">'C++'</span>, <span class="string">'Python'</span>, <span class="string">'JavaScript'</span>,
+        <span class="string">'React'</span>, <span class="string">'Machine Learning'</span>
+    ],
+    <span class="property">passions</span>: [
+        <span class="string">'Problem Solving'</span>,
+        <span class="string">'AI/ML Innovation'</span>,
+        <span class="string">'Clean Architecture'</span>
+    ],
+    <span class="property">currentStatus</span>: <span class="string">'Actively Learning & Building'</span>,
+    <span class="method">isReadyToCode</span>: <span class="keyword">function</span>() {
+        <span class="keyword">return</span> <span class="keyword">true</span>;
+    }
+};
+
+<span class="comment">// Executing developer analysis...</span>
+<span class="variable">console</span>.<span class="method">log</span>(<span class="variable">developer</span>.<span class="method">isReadyToCode</span>());
+<span class="output">&gt;&gt; true</span></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll Down">
+                <i data-lucide="chevron-down" class="bounce-animation"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead-text">
+                        I am a passionate Computer Science Engineering student dedicated to building impactful software solutions and solving real-world challenges.
+                    </p>
+                    <p>
+                        My journey in technology is driven by a deep curiosity about how things work under the hood. I enjoy exploring artificial intelligence, machine learning, and writing clean, efficient code. I thrive on translating complex problems into simple, user-centric, and premium digital solutions.
+                    </p>
+                    <p>
+                        Always eager to grow, I continuously keep myself updated with modern frameworks and methodologies, striving to merge core engineering principles with creative frontend and robust backend development.
+                    </p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-card">
+                            <span class="stat-num">B.Tech</span>
+                            <span class="stat-label">CSE Student</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Core Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">15+</span>
+                            <span class="stat-label">Tech Skills</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-focus">
+                    <div class="focus-card">
+                        <div class="focus-icon-wrapper purple-glow">
+                            <i data-lucide="brain"></i>
+                        </div>
+                        <div class="focus-info">
+                            <h3>AI & Machine Learning</h3>
+                            <p>Developing predictions, exploring data structures, and deploying smart algorithms.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="focus-card">
+                        <div class="focus-icon-wrapper blue-glow">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <div class="focus-info">
+                            <h3>Software Engineering</h3>
+                            <p>Writing robust applications with C++, Python, Java, and modern web architectures.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="focus-card">
+                        <div class="focus-icon-wrapper pink-glow">
+                            <i data-lucide="terminal"></i>
+                        </div>
+                        <div class="focus-info">
+                            <h3>Problem Solving</h3>
+                            <p>Deeply engaged in mastering Data Structures & Algorithms and solving logical challenges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Technical Expertise</h2>
+            
+            <div class="skills-container">
+                <!-- Languages Category -->
+                <div class="skills-group">
+                    <h3><i data-lucide="languages" class="group-icon"></i>Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">C++</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development Category -->
+                <div class="skills-group">
+                    <h3><i data-lucide="globe" class="group-icon"></i>Web Development</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript (ES6+)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Science Core Category -->
+                <div class="skills-group">
+                    <h3><i data-lucide="cpu" class="group-icon"></i>Computer Science Core</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">Data Structures & Algorithms</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Operating Systems</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">DBMS</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Computer Networks</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Frameworks Category -->
+                <div class="skills-group">
+                    <h3><i data-lucide="sliders" class="group-icon"></i>Tools & AI/ML</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">GitHub</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-graphic p-ml">
+                        <i data-lucide="pie-chart" class="graphic-icon"></i>
+                        <div class="graphic-glow-effect"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Machine Learning</span>
+                        <h3>Student Placement Prediction</h3>
+                        <p>An intelligent system applying classification algorithms to predict student placement probabilities based on academic history, skill sets, and interview metrics.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Scikit-Learn</span>
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Shubham9831" target="_blank" rel="noopener noreferrer" class="project-btn link-github" aria-label="GitHub Repository"><i data-lucide="github"></i> Code</a>
+                            <a href="#" class="project-btn link-live" aria-label="Live Demo"><i data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-graphic p-portfolio">
+                        <i data-lucide="layout" class="graphic-icon"></i>
+                        <div class="graphic-glow-effect"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Frontend Development</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A premium, fully responsive single-page portfolio utilizing glassmorphic cards, CSS-based active lighting animations, intersection reveals, and dynamic elements.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>Vanilla CSS</span>
+                            <span>JavaScript</span>
+                            <span>Lucide Icons</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Shubham9831" target="_blank" rel="noopener noreferrer" class="project-btn link-github" aria-label="GitHub Repository"><i data-lucide="github"></i> Code</a>
+                            <a href="#" class="project-btn link-live" aria-label="Live Demo"><i data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-graphic p-db">
+                        <i data-lucide="database" class="graphic-icon"></i>
+                        <div class="graphic-glow-effect"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Software Development</span>
+                        <h3>Library Management System</h3>
+                        <p>A clean application designed with a relational database backend to manage books, track lending details, handle user memberships, and search database indexes efficiently.</p>
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>SQL</span>
+                            <span>JDBC</span>
+                            <span>Swing / OOP</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Shubham9831" target="_blank" rel="noopener noreferrer" class="project-btn link-github" aria-label="GitHub Repository"><i data-lucide="github"></i> Code</a>
+                            <a href="#" class="project-btn link-live" aria-label="Live Demo"><i data-lucide="external-link"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card project-placeholder">
+                    <div class="project-graphic p-placeholder">
+                        <i data-lucide="sparkles" class="graphic-icon glow-pulse"></i>
+                        <div class="graphic-glow-effect"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Future Innovation</span>
+                        <h3>Upcoming AI/ML Project</h3>
+                        <p>Currently researching and designing a neural-network-based tool focusing on real-world pattern analysis and predictive intelligence. Stay tuned!</p>
+                        <div class="project-tech">
+                            <span>Deep Learning</span>
+                            <span>Computer Vision</span>
+                            <span>NLP</span>
+                        </div>
+                        <div class="project-actions">
+                            <span class="badge-status"><i data-lucide="lock"></i> In Planning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline-vertical">
+                <!-- Timeline Line -->
+                <div class="timeline-line"></div>
+                
+                <!-- Experience Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-badge-glow">
+                        <div class="badge-inner"></div>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-date">Upcoming / Present</span>
+                        <h3>Software Developer Intern</h3>
+                        <h4 class="timeline-company">Industry Opportunities</h4>
+                        <p>Actively searching and preparing for technical internship roles. Focused on contributing to production codebases, designing algorithms, and collaborating in agile developer workflows.</p>
+                    </div>
+                </div>
+                
+                <!-- Experience Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-badge-glow">
+                        <div class="badge-inner"></div>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-date">Self-Directed</span>
+                        <h3>Open Source Contributor & Freelancer</h3>
+                        <h4 class="timeline-company">Independent Work</h4>
+                        <p>Building local utility tools, contributing to developer repos, and managing custom templates. Gaining solid version control experience using Git and standard coding structures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline-vertical">
+                <div class="timeline-line"></div>
+                
+                <!-- Education Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-badge-glow">
+                        <div class="badge-inner"></div>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-date">2023 - Present (Current)</span>
+                        <h3>B.Tech in Computer Science & Engineering</h3>
+                        <h4 class="timeline-company">Maulana Abul Kalam Azad University of Technology</h4>
+                        <p>Rigorous study in core computer science elements including Data Structures, Design & Analysis of Algorithms, Databases, Operating Systems, and Advanced Machine Learning concepts.</p>
+                        <div class="timeline-details">
+                            <span><strong>Focus:</strong> Software Engineering & Data Systems</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section id="achievements" class="achievements-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="timeline-vertical">
+                <div class="timeline-line"></div>
+
+                <!-- Achievement Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-badge-glow">
+                        <div class="badge-inner"></div>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-date">Credentials Pending</span>
+                        <h3>Certified Machine Learning Specialist</h3>
+                        <h4 class="timeline-company">Platform Credential</h4>
+                        <p>Completed comprehensive study focusing on supervised/unsupervised algorithms, regression analysis, data pipelines, and classifier deployment metrics.</p>
+                    </div>
+                </div>
+
+                <!-- Achievement Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-badge-glow">
+                        <div class="badge-inner"></div>
+                    </div>
+                    <div class="timeline-content card-glass">
+                        <span class="timeline-date">Project Milestone</span>
+                        <h3>Hackathon Finalist</h3>
+                        <h4 class="timeline-company">Technical Innovation Challenge</h4>
+                        <p>Collaborated in a fast-paced development sprint to design, prototype, and pitch a solution addressing local community issues, leveraging cloud databases and modern frontends.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <!-- Contact info -->
+                <div class="contact-info">
+                    <div class="contact-header">
+                        <h3>Let's collaborate on something awesome.</h3>
+                        <p>I am actively looking for internship opportunities, open source collaborations, and interesting software projects. Drop a line and let's talk!</p>
+                    </div>
+                    
+                    <div class="contact-details-list">
+                        <!-- Email -->
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-item-info">
+                                <span>Email Me</span>
+                                <a href="mailto:sy9073909741@gmail.com" class="contact-link">sy9073909741@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i data-lucide="linkedin"></i>
+                            </div>
+                            <div class="contact-item-info">
+                                <span>LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/shubham-yadav-b644b3207" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/shubham-yadav-b644b3207</a>
+                            </div>
+                        </div>
+
+                        <!-- GitHub -->
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i data-lucide="github"></i>
+                            </div>
+                            <div class="contact-item-info">
+                                <span>GitHub Profile</span>
+                                <a href="https://github.com/Shubham9831" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/Shubham9831</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-item-info">
+                                <span>Call Me</span>
+                                <a href="tel:+916289559715" class="contact-link">+91 62895 59715</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact form -->
+                <div class="contact-form-wrapper card-glass">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i data-lucide="send" id="submit-icon"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Form Toast Response -->
+                    <div id="form-response" class="form-response">
+                        <div class="response-content">
+                            <i data-lucide="check-circle" class="response-icon"></i>
+                            <h4>Message Sent Successfully!</h4>
+                            <p>Thank you for reaching out, Shubham will get back to you shortly.</p>
+                            <button id="close-response-btn" class="btn btn-secondary btn-sm">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-accent">&lt;</span>SY<span class="logo-accent">/&gt;</span>
+                </a>
+                <p>Building modern applications and exploring intelligent data solutions.</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/Shubham9831" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="https://www.linkedin.com/in/shubham-yadav-b644b3207" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="mailto:sy9073909741@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Shubham Yadav. All rights reserved.</p>
+                <p class="developer">Designed & Developed by <span class="text-gradient font-bold">Shubham Yadav</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
